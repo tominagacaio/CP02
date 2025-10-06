@@ -29,10 +29,10 @@ Descreva a diferença entre classe e objeto em C#. Em seguida, escreva um pequen
     def apresentar(self):
         print(f"Olá, meu nome é {self.nome} e tenho {self.idade} anos.")
 
-  # Criação de uma instância da classe
+  Criação de uma instância da classe
   pessoa1 = Pessoa("Maria", 30)
 
-  # Chamando um método da instância
+  Chamando um método da instância
   pessoa1.apresentar()
 
 ___________________________________________________________________________________________________________________________________________________________________________________________
